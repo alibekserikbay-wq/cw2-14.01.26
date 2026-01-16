@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark Manager</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-green-50 text-gray-800">
+    <div class="flex min-h-screen">
+      <aside class="w-60 bg-white p-5 border-r">
+        <div class="flex items-center gap-2 mb-8">
+          <div class="bg-green-900 w-6 h-6 rounded-md"></div>
+          <b>Bookmark Manager</b>
+        </div>
+
+        <div class="space-y-3 text-sm mb-6">
+          <div class="flex items-center gap-2 bg-green-100 px-3 py-2 rounded">
+            <img src="images/house (1).svg" class="w-4" />
+            <p>Home</p>
+          </div>
+          <div class="flex items-center gap-2 px-3 py-2 text-gray-500">
+            <img src="images/archive.svg" class="w-4" />
+            <p>Archived</p>
+          </div>
+        </div>
+
+        <p class="text-xs font-semibold text-gray-400 mb-3">TAGS</p>
+
+        <div class="space-y-3 text-sm">
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>Community</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">5</span>
+          </div>
+
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>Compatibility</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">3</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="flex gap-2">
+              <img src="images/app.svg" class="w-4" />
+              <p>AI</p>
+            </div>
+            <span class="bg-green-100 rounded-full px-2">1</span>
+          </div>
+        </div>
+      </aside>
+      <main class="flex-1 p-8">
+        <div class="flex justify-between items-center mb-8">
+          <input
+            type="text"
+            placeholder="Search by title..."
+            class="border px-4 py-2 rounded w-1/3"
+          />
+
+          <div class="flex items-center gap-3">
+            <button
+              class="flex items-center gap-2 bg-green-900 text-white px-4 py-2 rounded"
+            >
+              <img src="images/plus-lg.svg" class="w-4" />
+              Add Bookmark
+            </button>
+            <div class="w-10 h-10 rounded-full bg-gray-300"></div>
+          </div>
+        </div>
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-xl font-semibold">All bookmarks</h2>
+          <div class="flex items-center gap-2 text-sm text-gray-500">
+            <img src="images/pin.svg" class="w-4" />
+            <p>Sort by</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-6">
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex gap-3">
+                <img src="images/frontend.png" class="w-10 h-10" />
+                <div>
+                  <h3 class="font-semibold">Frontend Mentor</h3>
+                  <p class="text-xs text-gray-500">frontendmentor.io</p>
+                </div>
+              </div>
+              <img src="images/three-dots-vertical.svg" class="w-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              Improve your front-end skills by building real projects with HTML,
+              CSS and JavaScript.
+            </p>
+
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">HTML</span>
+              <span class="bg-green-100 px-2 py-1 rounded">CSS</span>
+              <span class="bg-green-100 px-2 py-1 rounded">JavaScript</span>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <h3 class="font-semibold mb-2">MDN Web Docs</h3>
+            <p class="text-sm text-gray-600 mb-4">
+              Resources for developers, by developers.
+            </p>
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">Docs</span>
+              <span class="bg-green-100 px-2 py-1 rounded">Web</span>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <h3 class="font-semibold mb-2">Tailwind CSS</h3>
+            <p class="text-sm text-gray-600 mb-4">
+              Utility-first CSS framework.
+            </p>
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">CSS</span>
+              <span class="bg-green-100 px-2 py-1 rounded">Framework</span>
+            </div>
+          </div>
+        </div>
+         </div>
+        <div class="grid grid-cols-3 gap-6">
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex gap-3">
+                <img src="images/frontend.png" class="w-10 h-10" />
+                <div>
+                  <h3 class="font-semibold">Frontend Mentor</h3>
+                  <p class="text-xs text-gray-500">frontendmentor.io</p>
+                </div>
+              </div>
+              <img src="images/three-dots-vertical.svg" class="w-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              Improve your front-end skills by building real projects with HTML,
+              CSS and JavaScript.
+            </p>
+
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">HTML</span>
+              <span class="bg-green-100 px-2 py-1 rounded">CSS</span>
+              <span class="bg-green-100 px-2 py-1 rounded">JavaScript</span>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <h3 class="font-semibold mb-2">MDN Web Docs</h3>
+            <p class="text-sm text-gray-600 mb-4">
+              Resources for developers, by developers.
+            </p>
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">Docs</span>
+              <span class="bg-green-100 px-2 py-1 rounded">Web</span>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <h3 class="font-semibold mb-2">Tailwind CSS</h3>
+            <p class="text-sm text-gray-600 mb-4">
+              Utility-first CSS framework.
+            </p>
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">CSS</span>
+              <span class="bg-green-100 px-2 py-1 rounded">Framework</span>
+            </div>
+          </div>
+        </div>
+         </div>
+        <div class="grid grid-cols-3 gap-6">
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex gap-3">
+                <img src="images/frontend.png" class="w-10 h-10" />
+                <div>
+                  <h3 class="font-semibold">Frontend Mentor</h3>
+                  <p class="text-xs text-gray-500">frontendmentor.io</p>
+                </div>
+              </div>
+              <img src="images/three-dots-vertical.svg" class="w-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              Improve your front-end skills by building real projects with HTML,
+              CSS and JavaScript.
+            </p>
+
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">HTML</span>
+              <span class="bg-green-100 px-2 py-1 rounded">CSS</span>
+              <span class="bg-green-100 px-2 py-1 rounded">JavaScript</span>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <h3 class="font-semibold mb-2">MDN Web Docs</h3>
+            <p class="text-sm text-gray-600 mb-4">
+              Resources for developers, by developers.
+            </p>
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">Docs</span>
+              <span class="bg-green-100 px-2 py-1 rounded">Web</span>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <h3 class="font-semibold mb-2">Tailwind CSS</h3>
+            <p class="text-sm text-gray-600 mb-4">
+              Utility-first CSS framework.
+            </p>
+            <div class="flex gap-2 text-xs text-green-700">
+              <span class="bg-green-100 px-2 py-1 rounded">CSS</span>
+              <span class="bg-green-100 px-2 py-1 rounded">Framework</span>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
